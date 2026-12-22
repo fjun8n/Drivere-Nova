@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "serial": 2026122201,
+  "entries": [
+    { "id": "nvidia", "cat": "Placa video", "name": "NVIDIA GeForce", "hw": "^PCI\\\\VEN_10DE.*&CC_03|^PCI\\\\VEN_10DE&DEV_[0-9A-F]{4}", "dev": "NVIDIA.*(GeForce|RTX|GTX|Quadro)", "app": "NVIDIA App", "appRx": "^NVIDIA App", "winget": ["Nvidia.NVIDIAApp", "Nvidia.App"], "url": "https://www.nvidia.com/en-us/drivers/", "note": "NVIDIA App aduce driverul video nou si il tine la zi." },
+    { "id": "amd-gpu", "cat": "Placa video", "name": "AMD Radeon", "dev": "Radeon", "app": "AMD Software (Adrenalin)", "appRx": "AMD Software|Radeon Software", "url": "https://www.amd.com/en/support/download/drivers.html", "note": "AMD nu permite descarcarea din alte programe: se ia de pe pagina oficiala." },
+    { "id": "intel-gpu", "cat": "Placa video", "name": "Intel Graphics", "dev": "Intel.*(Arc|Iris|UHD|HD Graphics)", "app": "Intel Driver & Support Assistant", "appRx": "Driver (&|and) Support Assistant", "winget": ["Intel.IntelDriverAndSupportAssistant"], "url": "https://www.intel.com/content/www/us/en/support/detect.html", "note": "Gaseste driverele Intel de grafica, Wi-Fi, Bluetooth si chipset." },
+    { "id": "amd-chipset", "cat": "Procesor / chipset", "name": "Chipset AMD", "cpu": "AMD|Ryzen", "app": "AMD Chipset Software", "appRx": "^AMD Chipset Software", "url": "https://www.amd.com/en/support/download/drivers.html", "note": "Se ia de pe pagina AMD a placii de baza (AMD blocheaza descarcarea din alte programe)." },
+    { "id": "intel-chipset", "cat": "Procesor / chipset", "name": "Chipset Intel", "cpu": "Intel", "app": "Intel Driver & Support Assistant", "appRx": "Driver (&|and) Support Assistant", "winget": ["Intel.IntelDriverAndSupportAssistant"], "url": "https://www.intel.com/content/www/us/en/support/detect.html", "note": "Chipset, Management Engine, Wi-Fi si Bluetooth Intel." },
+    { "id": "tplink", "cat": "Retea", "name": "Adaptor TP-Link", "hw": "^USB\\\\VID_2357", "dev": "TP-?Link", "url": "https://www.tp-link.com/us/support/download/", "note": "Alege modelul si versiunea hardware (scrisa pe eticheta). Windows Update are de obicei driverul; foloseste intai 'Instaleaza'.", "models": { "0108": "TL-WN822N v4", "010C": "TL-WN722N v2", "0111": "TL-WN727N v5", "0115": "Archer T4U v3", "0126": "TL-WN8200ND v2", "012D": "Archer T3U", "0135": "TL-WN823N v2", "0138": "Archer T3U Plus" } },
+    { "id": "corsair", "cat": "Periferice", "name": "Corsair", "hw": "VID_1B1C", "app": "Corsair iCUE", "appRx": "iCUE", "winget": ["Corsair.iCUE.5", "Corsair.iCUE.4"], "url": "https://www.corsair.com/us/en/s/icue" },
+    { "id": "hyperx", "cat": "Periferice", "name": "HyperX", "hw": "VID_0951&PID_16", "dev": "HyperX", "app": "HyperX NGENUITY", "appRx": "NGENUITY", "winget": ["9P1TBXR6QDCX"], "url": "https://hyperx.com/pages/ngenuity" },
+    { "id": "attackshark", "cat": "Periferice", "name": "Attack Shark", "dev": "Attack ?Shark", "url": "https://attackshark.com/pages/driver-download", "note": "Fiecare model are programul lui: alege-l pe pagina oficiala." },
+    { "id": "mchose", "cat": "Periferice", "name": "MCHOSE", "dev": "MCHOSE", "url": "https://m-chose.com/mchose-hub/", "note": "Programul MCHOSE HUB de pe pagina oficiala." },
+    { "id": "logitech", "cat": "Periferice", "name": "Logitech", "hw": "VID_046D", "app": "Logitech G HUB", "appRx": "G HUB|LGHUB", "winget": ["Logitech.GHUB"], "url": "https://www.logitechg.com/innovation/g-hub.html" },
+    { "id": "razer", "cat": "Periferice", "name": "Razer", "hw": "VID_1532", "app": "Razer Synapse 4", "appRx": "Razer Synapse|RazerInstaller", "winget": ["RazerInc.RazerInstaller.Synapse4"], "url": "https://www.razer.com/synapse-4" },
+    { "id": "steelseries", "cat": "Periferice", "name": "SteelSeries", "hw": "VID_1038", "app": "SteelSeries GG", "appRx": "SteelSeries GG|SteelSeries Engine", "winget": ["SteelSeries.GG"], "url": "https://steelseries.com/gg" }
+  ]
+}
